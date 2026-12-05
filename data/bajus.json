@@ -1,12 +1,12 @@
 {
  "source": "BAJUS rates as republished on goldratebangladesh.today, checked hourly",
- "checked_at": "2026-12-03T18:00:40Z",
+ "checked_at": "2026-12-05T19:11:28Z",
  "latest": {
-  "date": "2026-12-03",
-  "k22": 202604,
-  "k21": 193506,
-  "k18": 166212,
-  "trad": 135477
+  "date": "2026-12-05",
+  "k22": 209427,
+  "k21": 199979,
+  "k18": 171811,
+  "trad": 140026
  },
  "history": [
   [
@@ -140,6 +140,10 @@
   [
    "2026-12-03",
    202604
+  ],
+  [
+   "2026-12-05",
+   209427
   ]
  ]
 }
